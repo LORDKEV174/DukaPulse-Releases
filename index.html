@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Download DukaPulse — Offline POS & M-Pesa Tracker</title>
   <meta name="description" content="Download DukaPulse for Android. Track sales, stock, and M-Pesa float offline." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f766e'/%3E%3Cpath d='M18 24h28l-2.5 22a4 4 0 0 1-4 3.5h-15a4 4 0 0 1-4-3.5L18 24z' fill='none' stroke='%23ffffff' stroke-width='3.5' stroke-linejoin='round'/%3E%3Cpath d='M25 24v-4a7 7 0 0 1 14 0v4' fill='none' stroke='%23ffffff' stroke-width='3.5' stroke-linecap='round'/%3E%3Cpath d='M23 37h4l2.5-5 4 9 2.5-4h5' fill='none' stroke='%235eead4' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
   <style>
     :root {
       --primary: #0f766e;
@@ -53,15 +54,34 @@
       font-weight: 700;
       padding: 4px 10px;
       border-radius: 999px;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
       border: 1px solid #ccfbf1;
+    }
+
+    .title-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .app-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background-color: var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      box-shadow: 0 2px 6px rgba(15, 118, 110, 0.25);
     }
 
     h1 {
       font-size: 26px;
       font-weight: 800;
       letter-spacing: -0.02em;
-      margin-bottom: 8px;
+      margin: 0;
     }
 
     .subtitle {
@@ -162,14 +182,22 @@
     <!-- Main Download Card -->
     <div class="card">
       <span class="badge">Works 100% Offline • Android</span>
-      <h1>DukaPulse</h1>
+      <div class="title-row">
+        <div class="app-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 64 64" fill="none">
+            <path d="M16 22h32l-3 26a5 5 0 0 1-5 4.5H24a5 5 0 0 1-5-4.5L16 22z" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+            <path d="M24 22v-5a8 8 0 0 1 16 0v5" stroke="#ffffff" stroke-width="4" stroke-linecap="round"/>
+            <path d="M22 38h5l3-6 4.5 11 3-5h5.5" stroke="#5eead4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <h1>DukaPulse</h1>
+      </div>
       <p class="subtitle">
         Fast daily sales, stock alerts, and M-Pesa float tracking built for your shop.
       </p>
 
-      <a href="https://github.com/LORDKEV174/DukaPulse-Releases/releases/latest/download/DukaPulse.apk
+       <a href="https://github.com/LORDKEV174/DukaPulse-Releases/releases/latest/download/DukaPulse.apk
             " class="download-btn">
-
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
           <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
           <polyline points="7 10 12 15 17 10"></polyline>
