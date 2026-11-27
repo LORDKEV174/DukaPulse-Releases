@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Download DukaPulse — Offline POS & M-Pesa Tracker</title>
+  <meta name="description" content="Download DukaPulse for Android. Track sales, stock, and M-Pesa float offline." />
+  <style>
+    :root {
+      --primary: #0f766e;
+      --primary-dark: #0d5c56;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent-bg: #f0fdfa;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 20px 16px 48px;
+    }
+
+    .container {
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 20px;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04);
+      margin-bottom: 16px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      border: 1px solid #ccfbf1;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    .download-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 17px;
+      font-weight: 700;
+      padding: 16px 20px;
+      border-radius: 12px;
+      transition: background-color 0.15s ease;
+    }
+
+    .download-btn:hover, .download-btn:active {
+      background-color: var(--primary-dark);
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .steps {
+      list-style: none;
+      counter-reset: step-counter;
+    }
+
+    .steps li {
+      counter-increment: step-counter;
+      position: relative;
+      padding-left: 36px;
+      margin-bottom: 14px;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .steps li:last-child {
+      margin-bottom: 0;
+    }
+
+    .steps li::before {
+      content: counter(step-counter);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 24px;
+      height: 24px;
+      background: var(--accent-bg);
+      color: var(--primary);
+      border: 1px solid #99f6e4;
+      border-radius: 50%;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .support-box {
+      text-align: center;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .whatsapp-link {
+      display: inline-block;
+      margin-top: 6px;
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Main Download Card -->
+    <div class="card">
+      <span class="badge">Works 100% Offline • Android</span>
+      <h1>DukaPulse</h1>
+      <p class="subtitle">
+        Fast daily sales, stock alerts, and M-Pesa float tracking built for your shop.
+      </p>
+
+      <a
+        href="https://github.com"
+        class="download-btn"
+        download
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+        Download App (APK)
+      </a>
+
+      <div class="meta-row">
+        <span>Version 1.0.0</span>
+        <span>Android 8.0+</span>
+        <span>Free Trial (14 Days)</span>
+      </div>
+    </div>
+
+    <!-- Step-by-Step Guide for Shopkeepers -->
+    <div class="card">
+      <h2>How to Install on Your Phone</h2>
+      <ol class="steps">
+        <li>Tap the green <strong>Download App (APK)</strong> button above.</li>
+        <li>If your phone says <em>"File might be harmful"</em>, tap <strong>Download anyway</strong>.</li>
+        <li>Open the downloaded <strong>DukaPulse.apk</strong> file from your notifications or Downloads folder.</li>
+        <li>If prompted, tap <strong>Settings</strong> &rarr; toggle ON <strong>Allow from this source</strong>, then go back and tap <strong>Install</strong>.</li>
+      </ol>
+    </div>
+
+    <!-- Support Footer -->
+    <div class="support-box">
+      Need help setting up your shop?
+      <br />
+      <a href="https://wa.me" class="whatsapp-link">
+        Chat with Support on WhatsApp &rarr;
+      </a>
+    </div>
+  </div>
+</body>
+</html>
